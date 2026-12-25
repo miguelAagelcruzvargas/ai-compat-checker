@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { RatedModel } from "../types";
-import { checkOllamaStatus, openExternal, pullOllamaModel, type PullProgress } from "../ollama";
+import { checkOllamaStatus, openExternal, openTerminalRun, pullOllamaModel, type PullProgress } from "../ollama";
 
 const CATEGORY_LABEL: Record<string, string> = {
   "Text (LLM)": "Texto",
@@ -26,6 +26,7 @@ type DownloadState =
 export default function ModelModal({ model, onClose }: { model: RatedModel; onClose: () => void }) {
   const [dl, setDl] = useState<DownloadState>({ phase: "idle" });
   const [copied, setCopied] = useState(false);
+  const [terminalError, setTerminalError] = useState<string | null>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -64,6 +65,17 @@ export default function ModelModal({ model, onClose }: { model: RatedModel; onCl
       setTimeout(() => setCopied(false), 1800);
     } catch {
       // portapapeles no disponible: el comando ya está visible para copiarlo a mano
+    }
+  };
+
+  const runInTerminal = async () => {
+    if (!model.ollama_tag) return;
+    setTerminalError(null);
+    try {
+      await openTerminalRun(model.ollama_tag);
+    } catch (e) {
+      setTerminalError(String((e as Error)?.message ?? e));
+      copyCommand();
     }
   };
 
@@ -134,11 +146,19 @@ export default function ModelModal({ model, onClose }: { model: RatedModel; onCl
                         ? "Comprobando Ollama…"
                         : "Descargar con Ollama"}
                 </button>
+                <button className="modal-btn" onClick={runInTerminal}>
+                  Abrir en terminal
+                </button>
                 <button className="modal-btn" onClick={copyCommand}>
                   {copied ? "Copiado ✓" : "Copiar comando"}
                 </button>
               </div>
               <code className="modal-command">{runCommand}</code>
+              {terminalError && (
+                <p className="modal-note modal-note--warn">
+                  No pude abrir una terminal ({terminalError}). Copié el comando al portapapeles.
+                </p>
+              )}
 
               {dl.phase === "downloading" && (
                 <div className="modal-progress">

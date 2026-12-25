@@ -1,5 +1,5 @@
 import { cleanGpuName } from "../format";
-import type { HardwareSnapshot } from "../types";
+import type { HardwareSnapshot, SoftwareSnapshot } from "../types";
 
 const OS_LABEL: Record<string, string> = {
   Windows: "Windows",
@@ -17,10 +17,12 @@ const VENDOR_LABEL: Record<string, string> = {
 
 export default function HardwarePanel({
   hw,
+  sw,
   onRescan,
   scanning,
 }: {
   hw: HardwareSnapshot;
+  sw: SoftwareSnapshot | null;
   onRescan: () => void;
   scanning: boolean;
 }) {
@@ -128,6 +130,33 @@ export default function HardwarePanel({
           </div>
         ))}
       </section>
+
+      {sw && (
+        <section className="panel-section">
+          <h3>Software</h3>
+          <div className="panel-stat-row">
+            <div className="panel-stat">
+              <span className="panel-stat-label">CUDA</span>
+              <span className={`panel-stat-value panel-stat-value--text${sw.cuda_available ? "" : " panel-stat-value--muted"}`}>
+                {sw.cuda_available ? sw.cuda_driver_version ?? "Sí" : "No detectado"}
+              </span>
+            </div>
+            <div className="panel-stat">
+              <span className="panel-stat-label">ROCm</span>
+              <span className={`panel-stat-value panel-stat-value--text${sw.rocm_available ? "" : " panel-stat-value--muted"}`}>
+                {sw.rocm_available ? sw.rocm_version ?? "Sí" : "No detectado"}
+              </span>
+            </div>
+            <div className="panel-stat">
+              <span className="panel-stat-label">Compiladores</span>
+              <span className={`panel-stat-value panel-stat-value--text${sw.compilers.length ? "" : " panel-stat-value--muted"}`}>
+                {sw.compilers.length ? sw.compilers.join(", ") : "Ninguno"}
+              </span>
+            </div>
+          </div>
+          {sw.cuda_toolkit_version && <p className="panel-note">CUDA Toolkit (nvcc): {sw.cuda_toolkit_version}</p>}
+        </section>
+      )}
     </aside>
   );
 }

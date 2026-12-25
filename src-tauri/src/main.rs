@@ -3,6 +3,7 @@
 
 mod hardware;
 mod ollama;
+mod software;
 
 use hardware::HardwareSnapshot;
 
@@ -17,7 +18,9 @@ fn main() {
             get_hardware,
             ollama::ollama_status,
             ollama::ollama_pull,
-            ollama::open_external
+            ollama::open_external,
+            ollama::open_terminal_run,
+            software::get_software
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

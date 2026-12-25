@@ -29,7 +29,7 @@ pub struct HardwareSnapshot {
     pub gpus: Vec<GpuInfo>,
 }
 
-fn run(cmd: &str, args: &[&str]) -> Option<String> {
+pub(crate) fn run(cmd: &str, args: &[&str]) -> Option<String> {
     Command::new(cmd)
         .args(args)
         .output()
@@ -39,7 +39,7 @@ fn run(cmd: &str, args: &[&str]) -> Option<String> {
         .filter(|s| !s.is_empty())
 }
 
-fn which(cmd: &str) -> bool {
+pub(crate) fn which(cmd: &str) -> bool {
     let finder = if cfg!(target_os = "windows") { "where" } else { "which" };
     run(finder, &[cmd]).is_some()
 }

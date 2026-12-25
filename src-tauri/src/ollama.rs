@@ -3,6 +3,9 @@ use serde::Serialize;
 use std::time::Duration;
 use tauri::{AppHandle, Emitter};
 
+#[cfg(target_os = "linux")]
+use crate::hardware::which;
+
 const OLLAMA_HOST: &str = "http://127.0.0.1:11434";
 
 fn is_valid_tag(tag: &str) -> bool {
@@ -77,6 +80,63 @@ pub async fn ollama_pull(app: AppHandle, tag: String) -> Result<(), String> {
     }
 
     Ok(())
+}
+
+const LINUX_TERMINALS: &[&str] = &["gnome-terminal", "konsole", "xfce4-terminal", "xterm", "x-terminal-emulator"];
+
+/// Abre una terminal real del sistema ejecutando `ollama run <tag>`, igual que
+/// hacía la versión en Python. Si no hay terminal disponible, devuelve error
+/// para que el frontend caiga de vuelta a "copiar comando".
+#[tauri::command]
+pub fn open_terminal_run(tag: String) -> Result<(), String> {
+    if !is_valid_tag(&tag) {
+        return Err(format!("Tag de Ollama inválido: {tag:?}"));
+    }
+    let command_text = format!("ollama run {tag}");
+
+    #[cfg(target_os = "windows")]
+    {
+        return std::process::Command::new("cmd")
+            .args(["/C", "start", "cmd", "/k", &command_text])
+            .spawn()
+            .map(|_| ())
+            .map_err(|e| e.to_string());
+    }
+
+    #[cfg(target_os = "macos")]
+    {
+        let script = format!(r#"tell app "Terminal" to do script "{command_text}""#);
+        return std::process::Command::new("osascript")
+            .args(["-e", &script])
+            .spawn()
+            .map(|_| ())
+            .map_err(|e| e.to_string());
+    }
+
+    #[cfg(target_os = "linux")]
+    {
+        for term in LINUX_TERMINALS {
+            if !which(term) {
+                continue;
+            }
+            let spawned = if *term == "gnome-terminal" {
+                std::process::Command::new(term)
+                    .args(["--", "bash", "-c", &format!("{command_text}; exec bash")])
+                    .spawn()
+            } else {
+                std::process::Command::new(term)
+                    .args(["-e", &format!("bash -c '{command_text}; exec bash'")])
+                    .spawn()
+            };
+            if spawned.is_ok() {
+                return Ok(());
+            }
+        }
+        return Err("No se encontró una terminal instalada en este sistema".into());
+    }
+
+    #[allow(unreachable_code)]
+    Err("Plataforma no soportada".into())
 }
 
 #[tauri::command]

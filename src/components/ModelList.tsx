@@ -2,7 +2,6 @@ import { useState } from "react";
 import { TIER_LABELS, TIER_ORDER } from "../compat";
 import type { RatedModel, Tier } from "../types";
 import ModelRow from "./ModelRow";
-import ModelModal from "./ModelModal";
 
 // Todos los grupos arrancan expandidos: el usuario quiere ver los 101 modelos
 // sin tener que adivinar que hay un acordeón escondiendo la mitad.
@@ -14,9 +13,14 @@ function commonText(models: RatedModel[], pick: (m: RatedModel) => string): stri
   return models.every((m) => pick(m) === first) ? first : null;
 }
 
-export default function ModelList({ models }: { models: RatedModel[] }) {
+export default function ModelList({
+  models,
+  onSelectModel,
+}: {
+  models: RatedModel[];
+  onSelectModel: (m: RatedModel) => void;
+}) {
   const [collapsed, setCollapsed] = useState<Partial<Record<Tier, boolean>>>(COLLAPSED_BY_DEFAULT);
-  const [selected, setSelected] = useState<RatedModel | null>(null);
 
   const byTier = new Map<Tier, RatedModel[]>();
   for (const tier of TIER_ORDER) byTier.set(tier, []);
@@ -61,7 +65,7 @@ export default function ModelList({ models }: { models: RatedModel[] }) {
                       key={m.id}
                       hideDetails={groupDetail !== null}
                       hideTip={groupTip !== null}
-                      onClick={() => setSelected(m)}
+                      onClick={() => onSelectModel(m)}
                     />
                   ))}
                 </div>
@@ -70,8 +74,6 @@ export default function ModelList({ models }: { models: RatedModel[] }) {
           </section>
         );
       })}
-
-      {selected && <ModelModal model={selected} onClose={() => setSelected(null)} />}
     </div>
   );
 }

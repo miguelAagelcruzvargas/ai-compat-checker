@@ -39,3 +39,12 @@ export async function openExternal(url: string): Promise<void> {
   const { invoke } = await import("@tauri-apps/api/core");
   await invoke("open_external", { url });
 }
+
+/** Abre una terminal real del sistema con `ollama run <tag>` ya escrito. Lanza si no hay terminal disponible. */
+export async function openTerminalRun(tag: string): Promise<void> {
+  if (!isTauri) {
+    throw new Error("Esto solo funciona en la app de escritorio.");
+  }
+  const { invoke } = await import("@tauri-apps/api/core");
+  await invoke("open_terminal_run", { tag });
+}

@@ -10,6 +10,54 @@ export const TIER_LABELS: Record<Tier, string> = {
 
 export const TIER_ORDER: Tier[] = ["RUNS_GREAT", "RUNS_WELL", "DECENT_SLOW", "TIGHT_FIT", "TOO_HEAVY"];
 
+export type UseCase = "all" | "chat" | "code" | "writing" | "analysis" | "translation" | "images" | "vision" | "rag";
+
+export const USE_CASE_LABELS: Record<UseCase, string> = {
+  all: "Todo uso",
+  chat: "Chat general",
+  code: "Código",
+  writing: "Escritura",
+  analysis: "Análisis",
+  translation: "Traducción",
+  images: "Imágenes",
+  vision: "Visión",
+  rag: "RAG / búsqueda",
+};
+
+const USE_CASE_BOOST: Partial<Record<UseCase, string[]>> = {
+  code: ["deepseek-coder", "qwen2.5-coder", "granite-code"],
+  writing: ["yi", "gemma", "mistral", "qwen"],
+  analysis: ["deepseek-r1", "phi", "mixtral", "glm"],
+  translation: ["qwen", "llama"],
+  vision: ["llava", "qwen3-vl"],
+  rag: ["nomic-embed-text"],
+};
+
+const TIER_SORT_ORDER: Record<Tier, number> = {
+  RUNS_GREAT: 0,
+  RUNS_WELL: 1,
+  DECENT_SLOW: 2,
+  TIGHT_FIT: 3,
+  TOO_HEAVY: 4,
+};
+
+/** Reordena por relevancia al caso de uso elegido, sin ocultar ningún modelo. */
+export function rankByUseCase(models: RatedModel[], useCase: UseCase): RatedModel[] {
+  if (useCase === "all" || useCase === "images") return models;
+  const boostNames = USE_CASE_BOOST[useCase] ?? [];
+  const sortKey = (m: RatedModel): [number, number, number] => {
+    const nameLower = `${m.name} ${m.ollama_tag ?? ""}`.toLowerCase();
+    const isBoost = boostNames.some((b) => nameLower.includes(b)) ? 1 : 0;
+    return [-isBoost, TIER_SORT_ORDER[m.status], -m.vram_q4];
+  };
+  return [...models].sort((a, b) => {
+    const ka = sortKey(a);
+    const kb = sortKey(b);
+    for (let i = 0; i < ka.length; i++) if (ka[i] !== kb[i]) return ka[i] - kb[i];
+    return 0;
+  });
+}
+
 const MAC_RAM_BUFFER_GREAT = 4.0;
 const MAC_RAM_BUFFER_WELL = 2.0;
 const WIN_VRAM_BUFFER_GREAT = 1.0;

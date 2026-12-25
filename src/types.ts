@@ -22,6 +22,15 @@ export interface HardwareSnapshot {
   gpus: GpuInfo[];
 }
 
+export interface SoftwareSnapshot {
+  cuda_available: boolean;
+  cuda_driver_version: string | null;
+  cuda_toolkit_version: string | null;
+  rocm_available: boolean;
+  rocm_version: string | null;
+  compilers: string[];
+}
+
 export type ModelCategory = "Text (LLM)" | "Image Generation";
 
 export interface ModelRecord {
