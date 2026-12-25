@@ -1,0 +1,24 @@
+[package]
+name = "ai-compat-checker"
+version = "0.1.0"
+description = "Comprueba qué modelos de IA locales puede correr tu PC"
+authors = ["Vigentra"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sysinfo = "0.32"
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream"] }
+futures-util = "0.3"
+
+[profile.release]
+panic = "unwind"
+codegen-units = 16
+lto = "thin"
+opt-level = "s"
+strip = true

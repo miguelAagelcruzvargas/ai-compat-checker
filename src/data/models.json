@@ -1,0 +1,1709 @@
+[
+  {
+    "id": "deepseek_r1_1.5b",
+    "name": "DeepSeek-R1 Distill Qwen 1.5B",
+    "category": "Text (LLM)",
+    "params": "1.5 Billion",
+    "context": "128K ctx",
+    "vram_q4": 1.8,
+    "ram_q4": 2.2,
+    "description": "Modelo de razonamiento ultraligero. Excelente para ordenadores de gama baja o portátiles básicos.",
+    "provider": "DeepSeek / Ollama",
+    "ollama_tag": "deepseek-r1:1.5b",
+    "use_cases": [
+      "analysis",
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "deepseek_r1_8b",
+    "name": "DeepSeek-R1 Distill Llama 8B",
+    "category": "Text (LLM)",
+    "params": "8 Billion",
+    "context": "128K ctx",
+    "vram_q4": 5.7,
+    "ram_q4": 8.5,
+    "description": "Modelo de razonamiento de alto nivel ideal para tareas complejas y programación. Excelente balance velocidad/calidad.",
+    "provider": "DeepSeek / Ollama",
+    "ollama_tag": "deepseek-r1:8b",
+    "use_cases": [
+      "analysis",
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "deepseek_r1_14b",
+    "name": "DeepSeek-R1 Distill Qwen 14B",
+    "category": "Text (LLM)",
+    "params": "14 Billion",
+    "context": "128K ctx",
+    "vram_q4": 9.5,
+    "ram_q4": 15,
+    "description": "Modelo intermedio de razonamiento avanzado. Ofrece respuestas muy precisas.",
+    "provider": "DeepSeek / Ollama",
+    "ollama_tag": "deepseek-r1:14b",
+    "use_cases": [
+      "analysis",
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "deepseek_r1_32b",
+    "name": "DeepSeek-R1 Distill Qwen 32B",
+    "category": "Text (LLM)",
+    "params": "32 Billion",
+    "context": "128K ctx",
+    "vram_q4": 20.5,
+    "ram_q4": 33,
+    "description": "Modelo de razonamiento potente para tareas complejas de nivel científico. Requiere hardware robusto.",
+    "provider": "DeepSeek / Ollama",
+    "ollama_tag": "deepseek-r1:32b",
+    "use_cases": [
+      "analysis",
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "deepseek_r1_70b",
+    "name": "DeepSeek-R1 Distill Llama 70B",
+    "category": "Text (LLM)",
+    "params": "70 Billion",
+    "context": "128K ctx",
+    "vram_q4": 44,
+    "ram_q4": 72,
+    "description": "Modelo destilado de nivel superior. Capacidad de razonamiento similar a GPT-4o de forma local.",
+    "provider": "DeepSeek / Ollama",
+    "ollama_tag": "deepseek-r1:70b",
+    "use_cases": [
+      "analysis",
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "deepseek_r1_671b",
+    "name": "DeepSeek-R1 Full (671B)",
+    "category": "Text (LLM)",
+    "params": "671 Billion",
+    "context": "128K ctx",
+    "vram_q4": 380,
+    "ram_q4": 410,
+    "description": "El modelo de razonamiento de código abierto más potente del mundo a escala completa. Requiere hardware de servidor empresarial.",
+    "provider": "DeepSeek / Ollama",
+    "ollama_tag": "deepseek-r1:671b",
+    "use_cases": [
+      "analysis",
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "llama_3.2_1b",
+    "name": "Llama 3.2 1B",
+    "category": "Text (LLM)",
+    "params": "1 Billion",
+    "context": "128K ctx",
+    "vram_q4": 1.2,
+    "ram_q4": 1.8,
+    "description": "Modelo extremadamente rápido y ligero de Meta. Perfecto para dispositivos móviles o portátiles antiguos.",
+    "provider": "Meta / Ollama",
+    "ollama_tag": "llama3.2:1b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "llama_3.2_3b",
+    "name": "Llama 3.2 3B",
+    "category": "Text (LLM)",
+    "params": "3 Billion",
+    "context": "128K ctx",
+    "vram_q4": 2.2,
+    "ram_q4": 3.5,
+    "description": "Excelente para tareas simples y chats rápidos en hardware ligero.",
+    "provider": "Meta / Ollama",
+    "ollama_tag": "llama3.2:3b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "llama_3.1_8b",
+    "name": "Llama 3.1 8B",
+    "category": "Text (LLM)",
+    "params": "8 Billion",
+    "context": "128K ctx",
+    "vram_q4": 5.5,
+    "ram_q4": 8,
+    "description": "El modelo generalista más popular. Conversación natural, traducción y codificación ligera.",
+    "provider": "Meta / Ollama",
+    "ollama_tag": "llama3.1:8b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "llama_3.1_70b",
+    "name": "Llama 3.1 70B",
+    "category": "Text (LLM)",
+    "params": "70 Billion",
+    "context": "128K ctx",
+    "vram_q4": 43,
+    "ram_q4": 70,
+    "description": "Modelo de Meta de 70B. Capacidad analítica superior para procesamiento de texto complejo.",
+    "provider": "Meta / Ollama",
+    "ollama_tag": "llama3.1:70b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "llama_3.3_70b",
+    "name": "Llama 3.3 70B",
+    "category": "Text (LLM)",
+    "params": "70 Billion",
+    "context": "128K ctx",
+    "vram_q4": 43,
+    "ram_q4": 70,
+    "description": "Modelo insignia de Meta. Gran precisión pero requiere una estación de trabajo con alta potencia de VRAM/RAM.",
+    "provider": "Meta / Ollama",
+    "ollama_tag": "llama3.3",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "phi_4_14b",
+    "name": "Phi-4 14B (Microsoft)",
+    "category": "Text (LLM)",
+    "params": "14 Billion",
+    "context": "16K ctx",
+    "vram_q4": 9.2,
+    "ram_q4": 14.5,
+    "description": "Modelo compacto de Microsoft centrado en lógica de alta gama y razonamiento científico.",
+    "provider": "Microsoft / Ollama",
+    "ollama_tag": "phi4",
+    "use_cases": [
+      "analysis",
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "gpt_oss_20b",
+    "name": "GPT-OSS 20B",
+    "category": "Text (LLM)",
+    "params": "20 Billion",
+    "context": "128K ctx",
+    "vram_q4": 14.8,
+    "ram_q4": 22,
+    "description": "Modelo abierto de OpenAI (MoE) con razonamiento ajustable. Muy bueno para tareas generales y codigo en una GPU de 16 GB.",
+    "provider": "OpenAI / Ollama",
+    "ollama_tag": "gpt-oss:20b",
+    "use_cases": [
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "mistral_small_4",
+    "name": "Mistral Small 4",
+    "category": "Text (LLM)",
+    "params": "119 Billion (MoE)",
+    "context": "128K ctx",
+    "vram_q4": 78,
+    "ram_q4": 125,
+    "description": "MoE con ~6B parametros activos: vision, razonamiento y codigo en un solo modelo bajo licencia Apache 2.0.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "mistral-small",
+    "use_cases": [
+      "chat",
+      "analysis"
+    ]
+  },
+  {
+    "id": "gemma_3_27b",
+    "name": "Gemma 3 27B",
+    "category": "Text (LLM)",
+    "params": "27 Billion",
+    "context": "128K ctx",
+    "vram_q4": 18.3,
+    "ram_q4": 29,
+    "description": "La última generación de Google Gemma. Nivel de razonamiento extremo en procesamiento de texto.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma3:27b",
+    "use_cases": [
+      "chat",
+      "writing"
+    ]
+  },
+  {
+    "id": "qwen_3.5_9b",
+    "name": "Qwen 3.5 9B",
+    "category": "Text (LLM)",
+    "params": "9 Billion",
+    "context": "256K ctx",
+    "vram_q4": 7.2,
+    "ram_q4": 10.8,
+    "description": "Modelo multilenguaje superlativo de Alibaba, excelente en lógica y conversación.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3.5:9b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "qwen_2.5_coder_32b",
+    "name": "Qwen 2.5 Coder 32B",
+    "category": "Text (LLM)",
+    "params": "32 Billion",
+    "context": "128K ctx",
+    "vram_q4": 20.5,
+    "ram_q4": 33,
+    "description": "El mejor modelo de codificación local. Programación avanzada a nivel de GPT-4o.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen2.5-coder:32b",
+    "use_cases": [
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "gemma_2_2b",
+    "name": "Gemma 2 2B",
+    "category": "Text (LLM)",
+    "params": "2 Billion",
+    "context": "8K ctx",
+    "vram_q4": 1.8,
+    "ram_q4": 2.8,
+    "description": "Modelo muy eficiente de Google. Respuestas rápidas y de alta calidad para su tamaño compacto.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma2:2b",
+    "use_cases": [
+      "chat",
+      "writing"
+    ]
+  },
+  {
+    "id": "gemma_2_9b",
+    "name": "Gemma 2 9B",
+    "category": "Text (LLM)",
+    "params": "9 Billion",
+    "context": "8K ctx",
+    "vram_q4": 6.2,
+    "ram_q4": 9.5,
+    "description": "Excelente para escritura y lógica. Supera a muchos modelos de 13B y 15B.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma2:9b",
+    "use_cases": [
+      "chat",
+      "writing"
+    ]
+  },
+  {
+    "id": "gemma_2_27b",
+    "name": "Gemma 2 27B",
+    "category": "Text (LLM)",
+    "params": "27 Billion",
+    "context": "8K ctx",
+    "vram_q4": 18,
+    "ram_q4": 29,
+    "description": "Rendimiento sobresaliente que se acerca a modelos de 70B pero a la mitad de su tamaño.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma2:27b",
+    "use_cases": [
+      "chat",
+      "writing"
+    ]
+  },
+  {
+    "id": "mistral_7b_instruct",
+    "name": "Mistral 7B Instruct",
+    "category": "Text (LLM)",
+    "params": "7 Billion",
+    "context": "32K ctx",
+    "vram_q4": 5,
+    "ram_q4": 7.5,
+    "description": "El clásico modelo de Mistral AI. Muy equilibrado y rápido en tareas sencillas.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "mistral",
+    "use_cases": [
+      "chat",
+      "analysis"
+    ]
+  },
+  {
+    "id": "mixtral_8x7b",
+    "name": "Mixtral 8x7B (MoE)",
+    "category": "Text (LLM)",
+    "params": "47 Billion (MoE)",
+    "context": "32K ctx",
+    "vram_q4": 26,
+    "ram_q4": 38,
+    "description": "Modelo MoE de Mistral AI. Ofrece velocidad de inferencia superior al activar solo partes de la red.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "mixtral",
+    "use_cases": [
+      "chat",
+      "analysis"
+    ]
+  },
+  {
+    "id": "mixtral_8x22b",
+    "name": "Mixtral 8x22B (MoE)",
+    "category": "Text (LLM)",
+    "params": "141 Billion (MoE)",
+    "context": "64K ctx",
+    "vram_q4": 75,
+    "ram_q4": 110,
+    "description": "El modelo MoE gigante de Mistral AI. Excepcional razonamiento matemático y de código.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "mixtral:8x22b",
+    "use_cases": [
+      "chat",
+      "analysis"
+    ]
+  },
+  {
+    "id": "qwen_2.5_7b",
+    "name": "Qwen 2.5 7B",
+    "category": "Text (LLM)",
+    "params": "7 Billion",
+    "context": "128K ctx",
+    "vram_q4": 5.2,
+    "ram_q4": 8,
+    "description": "Gran capacidad de redacción y comprensión en español en solo 7B de parámetros.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen2.5:7b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "qwen_2.5_14b",
+    "name": "Qwen 2.5 14B",
+    "category": "Text (LLM)",
+    "params": "14 Billion",
+    "context": "128K ctx",
+    "vram_q4": 9.5,
+    "ram_q4": 15,
+    "description": "Muy recomendado para redacción avanzada y tareas que superan a los modelos de 8B.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen2.5:14b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "qwen_2.5_72b",
+    "name": "Qwen 2.5 72B",
+    "category": "Text (LLM)",
+    "params": "72 Billion",
+    "context": "128K ctx",
+    "vram_q4": 44,
+    "ram_q4": 72,
+    "description": "Uno de los modelos más grandes y capaces disponibles para correr en local de forma autónoma.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen2.5:72b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "stable_diffusion_1.5",
+    "name": "Stable Diffusion 1.5",
+    "category": "Image Generation",
+    "params": "1 Billion",
+    "context": "N/A",
+    "vram_q4": 4,
+    "ram_q4": 8,
+    "description": "Generador de imágenes clásico y ligero. Cientos de modelos personalizados (checkpoints) disponibles en Civitai y HuggingFace.",
+    "provider": "Stability AI",
+    "download_url": "https://huggingface.co/runwayml/stable-diffusion-v1-5",
+    "use_cases": [
+      "images"
+    ]
+  },
+  {
+    "id": "stable_diffusion_xl",
+    "name": "Stable Diffusion XL (SDXL)",
+    "category": "Image Generation",
+    "params": "6.6 Billion",
+    "context": "N/A",
+    "vram_q4": 8,
+    "ram_q4": 16,
+    "description": "Estándar de calidad para imágenes fotorrealistas y artísticas de alta resolución (1024x1024).",
+    "provider": "Stability AI",
+    "download_url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+    "use_cases": [
+      "images"
+    ]
+  },
+  {
+    "id": "stable_diffusion_3_med",
+    "name": "Stable Diffusion 3 Medium",
+    "category": "Image Generation",
+    "params": "2 Billion",
+    "context": "N/A",
+    "vram_q4": 6.5,
+    "ram_q4": 12,
+    "description": "La tercera generación de SD. Comprensión mejorada de prompts de texto y mejor renderizado de textos.",
+    "provider": "Stability AI",
+    "download_url": "https://huggingface.co/stabilityai/stable-diffusion-3-medium",
+    "use_cases": [
+      "images"
+    ]
+  },
+  {
+    "id": "flux_1_schnell",
+    "name": "FLUX.1 Schnell",
+    "category": "Image Generation",
+    "params": "12 Billion",
+    "context": "N/A",
+    "vram_q4": 12,
+    "ram_q4": 24,
+    "description": "El modelo de generación de imágenes local más moderno y realista. Calidad extrema en solo 4 pasos de muestreo.",
+    "provider": "Black Forest Labs",
+    "download_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+    "use_cases": [
+      "images"
+    ]
+  },
+  {
+    "id": "flux_1_dev",
+    "name": "FLUX.1 Dev",
+    "category": "Image Generation",
+    "params": "12 Billion",
+    "context": "N/A",
+    "vram_q4": 14,
+    "ram_q4": 28,
+    "description": "El modelo de desarrollo de FLUX. Ofrece la máxima fidelidad y apego al prompt para generación de imágenes compleja.",
+    "provider": "Black Forest Labs",
+    "download_url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+    "use_cases": [
+      "images"
+    ]
+  },
+  {
+    "id": "phi_3_mini",
+    "name": "Phi-3 Mini 3.8B (Microsoft)",
+    "category": "Text (LLM)",
+    "params": "3.8 Billion",
+    "context": "4K ctx",
+    "vram_q4": 2.2,
+    "ram_q4": 4,
+    "description": "Modelo extremadamente rápido y ligero de Microsoft. Óptimo para dispositivos móviles o portátiles básicos.",
+    "provider": "Microsoft / Ollama",
+    "ollama_tag": "phi3",
+    "use_cases": [
+      "analysis",
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "qwen2.5_3b",
+    "name": "Qwen 2.5 3B (Alibaba)",
+    "category": "Text (LLM)",
+    "params": "3 Billion",
+    "context": "32K ctx",
+    "vram_q4": 2.2,
+    "ram_q4": 3.6,
+    "description": "Modelo muy veloz y preciso. Excelente balance entre tamaño y soporte multilenguaje.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen2.5:3b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "llama3_8b",
+    "name": "Llama 3 8B",
+    "category": "Text (LLM)",
+    "params": "8 Billion",
+    "context": "8K ctx",
+    "vram_q4": 5.7,
+    "ram_q4": 8.5,
+    "description": "Modelo generalista muy popular. Respuestas naturales, traducción y razonamiento básico rápido.",
+    "provider": "Meta / Ollama",
+    "ollama_tag": "llama3:8b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "falcon_7b",
+    "name": "Falcon 7B",
+    "category": "Text (LLM)",
+    "params": "7 Billion",
+    "context": "2K ctx",
+    "vram_q4": 5,
+    "ram_q4": 7.5,
+    "description": "Modelo ligero de TII. Eficiente para tareas básicas de automatización de texto.",
+    "provider": "TII / Ollama",
+    "ollama_tag": "falcon:7b",
+    "use_cases": [
+      "chat",
+      "analysis"
+    ]
+  },
+  {
+    "id": "glm4_9b",
+    "name": "GLM-4 9B",
+    "category": "Text (LLM)",
+    "params": "9 Billion",
+    "context": "128K ctx",
+    "vram_q4": 6.2,
+    "ram_q4": 9.5,
+    "description": "Modelo optimizado para llamadas a funciones (tool calling) y flujos basados en agentes.",
+    "provider": "Zhipu / Ollama",
+    "ollama_tag": "glm4:9b",
+    "use_cases": [
+      "chat",
+      "analysis"
+    ]
+  },
+  {
+    "id": "nomic_embed_text",
+    "name": "Nomic Embed Text",
+    "category": "Text (LLM)",
+    "params": "0.1 Billion",
+    "context": "8K ctx",
+    "vram_q4": 0.5,
+    "ram_q4": 0.8,
+    "description": "Modelo de embeddings extremadamente ligero e ideal para búsquedas semánticas y sistemas RAG.",
+    "provider": "Nomic / Ollama",
+    "ollama_tag": "nomic-embed-text",
+    "use_cases": [
+      "rag"
+    ]
+  },
+  {
+    "id": "qwen3_14b",
+    "name": "Qwen3 14B (Alibaba)",
+    "category": "Text (LLM)",
+    "params": "14 Billion",
+    "context": "128K ctx",
+    "vram_q4": 9.5,
+    "ram_q4": 15,
+    "description": "Modelo intermedio de Qwen3. Ideal para agentes de IA complejos y razonamiento extendido en varios idiomas.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3:14b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "llama3_70b_opt",
+    "name": "Llama 3 70B (Optimized)",
+    "category": "Text (LLM)",
+    "params": "70 Billion",
+    "context": "8K ctx",
+    "vram_q4": 43,
+    "ram_q4": 70,
+    "description": "Versión de 70B optimizada. Gran capacidad analítica para procesamiento de texto complejo localmente.",
+    "provider": "Meta / Ollama",
+    "ollama_tag": "llama3:70b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "falcon_40b",
+    "name": "Falcon 40B",
+    "category": "Text (LLM)",
+    "params": "40 Billion",
+    "context": "2K ctx",
+    "vram_q4": 26,
+    "ram_q4": 42,
+    "description": "Modelo intermedio de la familia Falcon. Buen rendimiento en procesamiento matemático básico.",
+    "provider": "TII / Ollama",
+    "ollama_tag": "falcon:40b",
+    "use_cases": [
+      "chat",
+      "analysis"
+    ]
+  },
+  {
+    "id": "yi_34b",
+    "name": "Yi 34B (01.AI)",
+    "category": "Text (LLM)",
+    "params": "34 Billion",
+    "context": "4K ctx",
+    "vram_q4": 22,
+    "ram_q4": 36,
+    "description": "Modelo de 01.AI enfocado en la escritura creativa y excelente soporte multilingüe.",
+    "provider": "01.AI / Ollama",
+    "ollama_tag": "yi:34b",
+    "use_cases": [
+      "writing",
+      "translation",
+      "chat"
+    ]
+  },
+  {
+    "id": "mistral_large_4",
+    "name": "Mistral Large 4",
+    "category": "Text (LLM)",
+    "params": "1 Trillion (MoE)",
+    "context": "1M ctx",
+    "vram_q4": 600,
+    "ram_q4": 950,
+    "description": "Insignia multimodal de Mistral AI (MoE ~1T parametros). Solo viable en estaciones de trabajo o servidores con mucha memoria.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "mistral-large",
+    "use_cases": [
+      "chat",
+      "analysis"
+    ]
+  },
+  {
+    "id": "falcon_180b",
+    "name": "Falcon 180B",
+    "category": "Text (LLM)",
+    "params": "180 Billion",
+    "context": "2K ctx",
+    "vram_q4": 110,
+    "ram_q4": 185,
+    "description": "Uno de los mayores modelos densos de código abierto. Excepcional razonamiento a gran escala.",
+    "provider": "TII / Ollama",
+    "ollama_tag": "falcon:180b",
+    "use_cases": [
+      "chat",
+      "analysis"
+    ]
+  },
+  {
+    "id": "llava_1.6",
+    "name": "LLaVA 1.6 8B (Vision)",
+    "category": "Text (LLM)",
+    "params": "8 Billion",
+    "context": "8K ctx",
+    "vram_q4": 5.8,
+    "ram_q4": 8.5,
+    "description": "Modelo de visión de código abierto. Habilita la entrada de texto e imágenes localmente.",
+    "provider": "Open-weight / Ollama",
+    "ollama_tag": "llava",
+    "use_cases": [
+      "chat",
+      "vision"
+    ]
+  },
+  {
+    "id": "gpt_oss_120b",
+    "name": "GPT-OSS 120B",
+    "category": "Text (LLM)",
+    "params": "117 Billion (MoE)",
+    "context": "128K ctx",
+    "vram_q4": 67.8,
+    "ram_q4": 111.9,
+    "description": "Version grande del modelo abierto de OpenAI. Razonamiento de nivel profesional; necesita 80 GB de memoria.",
+    "provider": "OpenAI / Ollama",
+    "ollama_tag": "gpt-oss:120b",
+    "use_cases": [
+      "chat",
+      "analysis",
+      "code"
+    ]
+  },
+  {
+    "id": "qwen3.8_27b",
+    "name": "Qwen3.8 27B",
+    "category": "Text (LLM)",
+    "params": "27 Billion",
+    "context": "256K ctx",
+    "vram_q4": 18.6,
+    "ram_q4": 29.8,
+    "description": "Modelo denso de Alibaba, de lo mejor para una sola GPU de 24 GB. Muy equilibrado en chat, codigo y analisis.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3.8:27b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis",
+      "writing",
+      "translation"
+    ]
+  },
+  {
+    "id": "qwen3.6_27b",
+    "name": "Qwen3.6 27B",
+    "category": "Text (LLM)",
+    "params": "27 Billion",
+    "context": "256K ctx",
+    "vram_q4": 18.7,
+    "ram_q4": 29.9,
+    "description": "Generacion anterior de Qwen en 27B: solido en logica, programacion y multilenguaje.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3.6:27b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis",
+      "writing",
+      "translation"
+    ]
+  },
+  {
+    "id": "qwen3.6_35b",
+    "name": "Qwen3.6 35B-A3B",
+    "category": "Text (LLM)",
+    "params": "35 Billion (MoE)",
+    "context": "256K ctx",
+    "vram_q4": 23.7,
+    "ram_q4": 37.9,
+    "description": "Mixture-of-Experts con solo 3B activos por token: rapido para su tamano. Ideal con 32 GB de memoria.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3.6:35b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis"
+    ]
+  },
+  {
+    "id": "qwen3_4b",
+    "name": "Qwen3 4B",
+    "category": "Text (LLM)",
+    "params": "4 Billion",
+    "context": "256K ctx",
+    "vram_q4": 3,
+    "ram_q4": 4.5,
+    "description": "Modelo compacto con modo de razonamiento. Buena opcion para portatiles sin GPU.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3:4b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "qwen3_8b",
+    "name": "Qwen3 8B",
+    "category": "Text (LLM)",
+    "params": "8 Billion",
+    "context": "128K ctx",
+    "vram_q4": 5.8,
+    "ram_q4": 8.7,
+    "description": "El punto dulce de Qwen3 para 8 GB de VRAM: rapido y bastante capaz.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3:8b",
+    "use_cases": [
+      "chat",
+      "code",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "qwen3_30b",
+    "name": "Qwen3 30B-A3B",
+    "category": "Text (LLM)",
+    "params": "30 Billion (MoE)",
+    "context": "256K ctx",
+    "vram_q4": 19.6,
+    "ram_q4": 31.4,
+    "description": "MoE de 30B con 3B activos: calidad de modelo grande con velocidad de uno pequeno.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3:30b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis"
+    ]
+  },
+  {
+    "id": "qwen3_32b",
+    "name": "Qwen3 32B",
+    "category": "Text (LLM)",
+    "params": "32 Billion",
+    "context": "128K ctx",
+    "vram_q4": 21.2,
+    "ram_q4": 33.9,
+    "description": "Modelo denso de 32B para GPU de 24 GB. Excelente razonamiento.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3:32b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis",
+      "writing"
+    ]
+  },
+  {
+    "id": "qwen3.5_4b",
+    "name": "Qwen3.5 4B",
+    "category": "Text (LLM)",
+    "params": "4 Billion",
+    "context": "256K ctx",
+    "vram_q4": 3.8,
+    "ram_q4": 5.7,
+    "description": "Pequeno y eficiente, con buen soporte de idiomas.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3.5:4b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "writing"
+    ]
+  },
+  {
+    "id": "qwen3_coder_30b",
+    "name": "Qwen3-Coder 30B-A3B",
+    "category": "Text (LLM)",
+    "params": "30 Billion (MoE)",
+    "context": "256K ctx",
+    "vram_q4": 19.6,
+    "ram_q4": 31.4,
+    "description": "Especializado en programacion y agentes de codigo. Muy rapido gracias a su arquitectura MoE.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3-coder:30b",
+    "use_cases": [
+      "code"
+    ]
+  },
+  {
+    "id": "qwen3_vl_2b",
+    "name": "Qwen3-VL 2B",
+    "category": "Text (LLM)",
+    "params": "2 Billion",
+    "context": "256K ctx",
+    "vram_q4": 2.4,
+    "ram_q4": 3,
+    "description": "Entiende imagenes y texto en un tamano minimo.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3-vl:2b",
+    "use_cases": [
+      "vision"
+    ]
+  },
+  {
+    "id": "qwen3_vl_4b",
+    "name": "Qwen3-VL 4B",
+    "category": "Text (LLM)",
+    "params": "4 Billion",
+    "context": "256K ctx",
+    "vram_q4": 3.8,
+    "ram_q4": 5.7,
+    "description": "Modelo de vision ligero: describe imagenes, lee capturas y documentos.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3-vl:4b",
+    "use_cases": [
+      "vision",
+      "chat"
+    ]
+  },
+  {
+    "id": "qwen3_vl_8b",
+    "name": "Qwen3-VL 8B",
+    "category": "Text (LLM)",
+    "params": "8 Billion",
+    "context": "256K ctx",
+    "vram_q4": 6.8,
+    "ram_q4": 10.2,
+    "description": "Vision y lenguaje equilibrado. Lee documentos, graficos e imagenes.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3-vl:8b",
+    "use_cases": [
+      "vision",
+      "chat"
+    ]
+  },
+  {
+    "id": "qwen3_vl_32b",
+    "name": "Qwen3-VL 32B",
+    "category": "Text (LLM)",
+    "params": "32 Billion",
+    "context": "256K ctx",
+    "vram_q4": 21.9,
+    "ram_q4": 35,
+    "description": "Modelo de vision de alta calidad para GPU de 24 GB.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3-vl:32b",
+    "use_cases": [
+      "vision",
+      "analysis"
+    ]
+  },
+  {
+    "id": "gemma3_1b",
+    "name": "Gemma 3 1B",
+    "category": "Text (LLM)",
+    "params": "1 Billion",
+    "context": "32K ctx",
+    "vram_q4": 1.2,
+    "ram_q4": 1.5,
+    "description": "El modelo mas ligero de Gemma 3. Funciona en casi cualquier equipo.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma3:1b",
+    "use_cases": [
+      "chat"
+    ]
+  },
+  {
+    "id": "gemma3_4b",
+    "name": "Gemma 3 4B",
+    "category": "Text (LLM)",
+    "params": "4 Billion",
+    "context": "128K ctx",
+    "vram_q4": 3.9,
+    "ram_q4": 5.8,
+    "description": "Pequeno, multilingue y con vision. Muy buena relacion calidad/tamano.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma3:4b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma3_12b",
+    "name": "Gemma 3 12B",
+    "category": "Text (LLM)",
+    "params": "12 Billion",
+    "context": "128K ctx",
+    "vram_q4": 8.8,
+    "ram_q4": 14.1,
+    "description": "Gemma 3 de tamano medio con vision; cabe en 12 GB de VRAM.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma3:12b",
+    "use_cases": [
+      "chat",
+      "writing",
+      "translation",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma4_e2b",
+    "name": "Gemma 4 E2B",
+    "category": "Text (LLM)",
+    "params": "2 Billion (efectivos)",
+    "context": "128K ctx",
+    "vram_q4": 5.1,
+    "ram_q4": 7.6,
+    "description": "Gemma 4 pensado para moviles y portatiles: muy eficiente.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma4:e2b",
+    "use_cases": [
+      "chat",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma4_e4b",
+    "name": "Gemma 4 E4B",
+    "category": "Text (LLM)",
+    "params": "4 Billion (efectivos)",
+    "context": "128K ctx",
+    "vram_q4": 7.2,
+    "ram_q4": 10.8,
+    "description": "Gemma 4 compacto con buen rendimiento en equipos de 8 GB.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma4:e4b",
+    "use_cases": [
+      "chat",
+      "translation",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma4_12b",
+    "name": "Gemma 4 12B",
+    "category": "Text (LLM)",
+    "params": "12 Billion",
+    "context": "128K ctx",
+    "vram_q4": 8.6,
+    "ram_q4": 13.8,
+    "description": "El Gemma 4 recomendado para equipos con 16 GB de memoria.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma4:12b",
+    "use_cases": [
+      "chat",
+      "writing",
+      "translation",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma4_26b",
+    "name": "Gemma 4 26B-A4B",
+    "category": "Text (LLM)",
+    "params": "26 Billion (MoE)",
+    "context": "128K ctx",
+    "vram_q4": 19.7,
+    "ram_q4": 31.5,
+    "description": "MoE con 4B activos: gran calidad y velocidad razonable en 24 GB.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma4:26b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis",
+      "vision"
+    ]
+  },
+  {
+    "id": "gemma4_31b",
+    "name": "Gemma 4 31B",
+    "category": "Text (LLM)",
+    "params": "31 Billion",
+    "context": "128K ctx",
+    "vram_q4": 21.4,
+    "ram_q4": 34.2,
+    "description": "El Gemma 4 mas capaz de la familia, para GPU de 24 GB.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "gemma4:31b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis",
+      "vision"
+    ]
+  },
+  {
+    "id": "devstral_24b",
+    "name": "Devstral 24B",
+    "category": "Text (LLM)",
+    "params": "24 Billion",
+    "context": "128K ctx",
+    "vram_q4": 15.1,
+    "ram_q4": 24.2,
+    "description": "Modelo de Mistral enfocado en ingenieria de software y agentes de codigo.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "devstral:24b",
+    "use_cases": [
+      "code"
+    ]
+  },
+  {
+    "id": "devstral_small_2_24b",
+    "name": "Devstral Small 2 24B",
+    "category": "Text (LLM)",
+    "params": "24 Billion",
+    "context": "128K ctx",
+    "vram_q4": 16.1,
+    "ram_q4": 25.8,
+    "description": "Segunda generacion de Devstral para tareas de programacion con herramientas.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "devstral-small-2:24b",
+    "use_cases": [
+      "code"
+    ]
+  },
+  {
+    "id": "magistral_24b",
+    "name": "Magistral 24B",
+    "category": "Text (LLM)",
+    "params": "24 Billion",
+    "context": "128K ctx",
+    "vram_q4": 15.1,
+    "ram_q4": 24.2,
+    "description": "Modelo de razonamiento de Mistral AI con cadena de pensamiento.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "magistral:24b",
+    "use_cases": [
+      "analysis",
+      "chat",
+      "code"
+    ]
+  },
+  {
+    "id": "mistral_nemo_12b",
+    "name": "Mistral Nemo 12B",
+    "category": "Text (LLM)",
+    "params": "12 Billion",
+    "context": "128K ctx",
+    "vram_q4": 7.7,
+    "ram_q4": 11.6,
+    "description": "Modelo de 12B multilingue con contexto largo; cabe en 8-12 GB.",
+    "provider": "Mistral AI / NVIDIA / Ollama",
+    "ollama_tag": "mistral-nemo:12b",
+    "use_cases": [
+      "chat",
+      "writing",
+      "translation"
+    ]
+  },
+  {
+    "id": "codestral_22b",
+    "name": "Codestral 22B",
+    "category": "Text (LLM)",
+    "params": "22 Billion",
+    "context": "32K ctx",
+    "vram_q4": 13.4,
+    "ram_q4": 21.4,
+    "description": "Modelo de Mistral especializado en generar y completar codigo en mas de 80 lenguajes.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "codestral:22b",
+    "use_cases": [
+      "code"
+    ]
+  },
+  {
+    "id": "ministral_3_3b",
+    "name": "Ministral 3 3B",
+    "category": "Text (LLM)",
+    "params": "3 Billion",
+    "context": "128K ctx",
+    "vram_q4": 3.5,
+    "ram_q4": 5.2,
+    "description": "Modelo pequeno de Mistral para equipos modestos.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "ministral-3:3b",
+    "use_cases": [
+      "chat",
+      "vision"
+    ]
+  },
+  {
+    "id": "ministral_3_8b",
+    "name": "Ministral 3 8B",
+    "category": "Text (LLM)",
+    "params": "8 Billion",
+    "context": "128K ctx",
+    "vram_q4": 6.6,
+    "ram_q4": 9.9,
+    "description": "Equilibrado y rapido en 8 GB de VRAM.",
+    "provider": "Mistral AI / Ollama",
+    "ollama_tag": "ministral-3:8b",
+    "use_cases": [
+      "chat",
+      "vision",
+      "writing"
+    ]
+  },
+  {
+    "id": "phi4_mini_3.8b",
+    "name": "Phi-4 Mini 3.8B",
+    "category": "Text (LLM)",
+    "params": "3.8 Billion",
+    "context": "128K ctx",
+    "vram_q4": 3,
+    "ram_q4": 4.5,
+    "description": "Modelo pequeno de Microsoft con buen razonamiento para su tamano.",
+    "provider": "Microsoft / Ollama",
+    "ollama_tag": "phi4-mini:3.8b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis"
+    ]
+  },
+  {
+    "id": "phi4_reasoning_14b",
+    "name": "Phi-4 Reasoning 14B",
+    "category": "Text (LLM)",
+    "params": "14 Billion",
+    "context": "32K ctx",
+    "vram_q4": 11.8,
+    "ram_q4": 18.9,
+    "description": "Version de Phi-4 entrenada para razonar paso a paso en matematicas y logica.",
+    "provider": "Microsoft / Ollama",
+    "ollama_tag": "phi4-reasoning:14b",
+    "use_cases": [
+      "analysis",
+      "code"
+    ]
+  },
+  {
+    "id": "granite4_micro",
+    "name": "Granite 4 Micro",
+    "category": "Text (LLM)",
+    "params": "3 Billion",
+    "context": "128K ctx",
+    "vram_q4": 2.6,
+    "ram_q4": 3.2,
+    "description": "Modelo empresarial ligero de IBM, bueno para RAG y herramientas.",
+    "provider": "IBM / Ollama",
+    "ollama_tag": "granite4:micro",
+    "use_cases": [
+      "chat",
+      "code",
+      "rag"
+    ]
+  },
+  {
+    "id": "granite4_tiny_h",
+    "name": "Granite 4 Tiny-H",
+    "category": "Text (LLM)",
+    "params": "7 Billion (MoE)",
+    "context": "128K ctx",
+    "vram_q4": 4.7,
+    "ram_q4": 7.1,
+    "description": "Arquitectura hibrida Mamba/Transformer: muy eficiente en memoria con contextos largos.",
+    "provider": "IBM / Ollama",
+    "ollama_tag": "granite4:tiny-h",
+    "use_cases": [
+      "chat",
+      "code",
+      "rag"
+    ]
+  },
+  {
+    "id": "granite4_small_h",
+    "name": "Granite 4 Small-H",
+    "category": "Text (LLM)",
+    "params": "32 Billion (MoE)",
+    "context": "128K ctx",
+    "vram_q4": 20.5,
+    "ram_q4": 32.8,
+    "description": "Granite 4 hibrido de tamano medio para tareas empresariales.",
+    "provider": "IBM / Ollama",
+    "ollama_tag": "granite4:small-h",
+    "use_cases": [
+      "chat",
+      "code",
+      "rag",
+      "analysis"
+    ]
+  },
+  {
+    "id": "llama4_scout",
+    "name": "Llama 4 Scout 109B",
+    "category": "Text (LLM)",
+    "params": "109 Billion (MoE)",
+    "context": "10M ctx",
+    "vram_q4": 69.8,
+    "ram_q4": 115.2,
+    "description": "MoE multimodal de Meta con contexto larguisimo. Necesita mas de 64 GB de memoria.",
+    "provider": "Meta / Ollama",
+    "ollama_tag": "llama4:scout",
+    "use_cases": [
+      "chat",
+      "vision",
+      "analysis"
+    ]
+  },
+  {
+    "id": "llama4_maverick",
+    "name": "Llama 4 Maverick 400B",
+    "category": "Text (LLM)",
+    "params": "400 Billion (MoE)",
+    "context": "1M ctx",
+    "vram_q4": 256,
+    "ram_q4": 422,
+    "description": "Hermano mayor de Llama 4 Scout: MoE multimodal de 400B con 128 expertos, pensado para servidores potentes.",
+    "provider": "Meta / Ollama",
+    "ollama_tag": "llama4:maverick",
+    "use_cases": [
+      "chat",
+      "vision",
+      "analysis"
+    ]
+  },
+  {
+    "id": "nemotron_3.5_bolt_74b_a9b",
+    "name": "Nemotron 3.5 Bolt 74B-A9B",
+    "category": "Text (LLM)",
+    "params": "74 Billion (MoE)",
+    "context": "256K ctx",
+    "vram_q4": 25.9,
+    "ram_q4": 41.4,
+    "description": "MoE de NVIDIA con solo 9B activos: calidad alta cabiendo en ~25 GB.",
+    "provider": "NVIDIA / Ollama",
+    "ollama_tag": "nemotron-3.5-bolt:74b-a9b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis"
+    ]
+  },
+  {
+    "id": "nemotron_3.5_super_120b",
+    "name": "Nemotron 3.5 Super 120B",
+    "category": "Text (LLM)",
+    "params": "120 Billion (MoE)",
+    "context": "1M ctx",
+    "vram_q4": 93.3,
+    "ram_q4": 153.9,
+    "description": "Modelo hibrido Mamba/Transformer de NVIDIA para estaciones de trabajo con 96 GB o mas.",
+    "provider": "NVIDIA / Ollama",
+    "ollama_tag": "nemotron-3.5-super:120b",
+    "use_cases": [
+      "analysis",
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "glm_4.7_flash_latest",
+    "name": "GLM-4.7 Flash",
+    "category": "Text (LLM)",
+    "params": "30 Billion (MoE)",
+    "context": "128K+ ctx",
+    "vram_q4": 20,
+    "ram_q4": 32,
+    "description": "Modelo agil de Zhipu AI para agentes y programacion, cabe en 24 GB.",
+    "provider": "Zhipu AI / Ollama",
+    "ollama_tag": "glm-4.7-flash:latest",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis"
+    ]
+  },
+  {
+    "id": "olmo_3_7b",
+    "name": "OLMo 3 7B",
+    "category": "Text (LLM)",
+    "params": "7 Billion",
+    "context": "64K ctx",
+    "vram_q4": 5,
+    "ram_q4": 7.5,
+    "description": "Modelo totalmente abierto (datos y codigo) del Allen Institute.",
+    "provider": "Allen AI / Ollama",
+    "ollama_tag": "olmo-3:7b",
+    "use_cases": [
+      "chat",
+      "analysis"
+    ]
+  },
+  {
+    "id": "olmo_3_32b",
+    "name": "OLMo 3 32B",
+    "category": "Text (LLM)",
+    "params": "32 Billion",
+    "context": "64K ctx",
+    "vram_q4": 20.5,
+    "ram_q4": 32.8,
+    "description": "OLMo 3 grande, totalmente abierto y con razonamiento.",
+    "provider": "Allen AI / Ollama",
+    "ollama_tag": "olmo-3:32b",
+    "use_cases": [
+      "analysis",
+      "chat"
+    ]
+  },
+  {
+    "id": "lfm3_latest",
+    "name": "LFM3 (Liquid AI)",
+    "category": "Text (LLM)",
+    "params": "1 Billion",
+    "context": "32K ctx",
+    "vram_q4": 1.5,
+    "ram_q4": 1.9,
+    "description": "Modelo ultrarrapido de Liquid AI disenado para correr en CPU y dispositivos pequenos.",
+    "provider": "Liquid AI / Ollama",
+    "ollama_tag": "lfm3:latest",
+    "use_cases": [
+      "chat"
+    ]
+  },
+  {
+    "id": "cogito_8b",
+    "name": "Cogito 8B",
+    "category": "Text (LLM)",
+    "params": "8 Billion",
+    "context": "128K ctx",
+    "vram_q4": 5.4,
+    "ram_q4": 8.1,
+    "description": "Modelo hibrido con modo de razonamiento opcional.",
+    "provider": "Deep Cogito / Ollama",
+    "ollama_tag": "cogito:8b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis"
+    ]
+  },
+  {
+    "id": "cogito_14b",
+    "name": "Cogito 14B",
+    "category": "Text (LLM)",
+    "params": "14 Billion",
+    "context": "128K ctx",
+    "vram_q4": 9.7,
+    "ram_q4": 15.5,
+    "description": "Version de 14B de Cogito, rinde por encima de su tamano.",
+    "provider": "Deep Cogito / Ollama",
+    "ollama_tag": "cogito:14b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis"
+    ]
+  },
+  {
+    "id": "deepseek_r1_7b",
+    "name": "DeepSeek-R1 Distill Qwen 7B",
+    "category": "Text (LLM)",
+    "params": "7 Billion",
+    "context": "128K ctx",
+    "vram_q4": 5.2,
+    "ram_q4": 7.8,
+    "description": "Razonamiento destilado de DeepSeek-R1 en un tamano muy manejable.",
+    "provider": "DeepSeek / Ollama",
+    "ollama_tag": "deepseek-r1:7b",
+    "use_cases": [
+      "analysis",
+      "code",
+      "chat"
+    ]
+  },
+  {
+    "id": "deepseek_coder_6.7b",
+    "name": "DeepSeek-Coder 6.7B",
+    "category": "Text (LLM)",
+    "params": "6.7 Billion",
+    "context": "16K ctx",
+    "vram_q4": 4.3,
+    "ram_q4": 6.4,
+    "description": "Modelo ligero especializado en programacion.",
+    "provider": "DeepSeek / Ollama",
+    "ollama_tag": "deepseek-coder:6.7b",
+    "use_cases": [
+      "code"
+    ]
+  },
+  {
+    "id": "deepseek_coder_v2_16b",
+    "name": "DeepSeek-Coder V2 16B",
+    "category": "Text (LLM)",
+    "params": "16 Billion (MoE)",
+    "context": "128K ctx",
+    "vram_q4": 9.6,
+    "ram_q4": 15.4,
+    "description": "MoE especializado en codigo, rapido y de buen nivel.",
+    "provider": "DeepSeek / Ollama",
+    "ollama_tag": "deepseek-coder-v2:16b",
+    "use_cases": [
+      "code"
+    ]
+  },
+  {
+    "id": "deepseek_v4.1_flash",
+    "name": "DeepSeek V4.1 Flash",
+    "category": "Text (LLM)",
+    "params": "552 Billion (MoE)",
+    "context": "128K ctx",
+    "vram_q4": 312,
+    "ram_q4": 337,
+    "description": "Linea general (no solo razonamiento) mas reciente de DeepSeek: MoE enorme con pocos parametros activos por token.",
+    "provider": "DeepSeek / Ollama",
+    "ollama_tag": "deepseek-v4.1-flash",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis"
+    ]
+  },
+  {
+    "id": "qwen2.5_coder_7b",
+    "name": "Qwen2.5-Coder 7B",
+    "category": "Text (LLM)",
+    "params": "7 Billion",
+    "context": "128K ctx",
+    "vram_q4": 5.2,
+    "ram_q4": 7.8,
+    "description": "Asistente de codigo compacto para 8 GB de VRAM.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen2.5-coder:7b",
+    "use_cases": [
+      "code"
+    ]
+  },
+  {
+    "id": "qwen2.5_coder_14b",
+    "name": "Qwen2.5-Coder 14B",
+    "category": "Text (LLM)",
+    "params": "14 Billion",
+    "context": "128K ctx",
+    "vram_q4": 9.7,
+    "ram_q4": 15.5,
+    "description": "Buen equilibrio entre calidad de codigo y requisitos.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen2.5-coder:14b",
+    "use_cases": [
+      "code"
+    ]
+  },
+  {
+    "id": "starcoder2_15b",
+    "name": "StarCoder2 15B",
+    "category": "Text (LLM)",
+    "params": "15 Billion",
+    "context": "16K ctx",
+    "vram_q4": 9.8,
+    "ram_q4": 15.7,
+    "description": "Modelo abierto para autocompletado y generacion de codigo.",
+    "provider": "BigCode / Ollama",
+    "ollama_tag": "starcoder2:15b",
+    "use_cases": [
+      "code"
+    ]
+  },
+  {
+    "id": "smollm2_1.7b",
+    "name": "SmolLM2 1.7B",
+    "category": "Text (LLM)",
+    "params": "1.7 Billion",
+    "context": "8K ctx",
+    "vram_q4": 2.3,
+    "ram_q4": 2.9,
+    "description": "Modelo diminuto de Hugging Face para equipos muy limitados.",
+    "provider": "Hugging Face / Ollama",
+    "ollama_tag": "smollm2:1.7b",
+    "use_cases": [
+      "chat"
+    ]
+  },
+  {
+    "id": "command_r7b_latest",
+    "name": "Command R7B",
+    "category": "Text (LLM)",
+    "params": "7 Billion",
+    "context": "128K ctx",
+    "vram_q4": 5.7,
+    "ram_q4": 8.6,
+    "description": "Modelo de Cohere optimizado para RAG y uso de herramientas.",
+    "provider": "Cohere / Ollama",
+    "ollama_tag": "command-r7b:latest",
+    "use_cases": [
+      "rag",
+      "chat",
+      "translation"
+    ]
+  },
+  {
+    "id": "exaone_deep_7.8b",
+    "name": "EXAONE Deep 7.8B",
+    "category": "Text (LLM)",
+    "params": "7.8 Billion",
+    "context": "32K ctx",
+    "vram_q4": 5.3,
+    "ram_q4": 7.9,
+    "description": "Modelo de razonamiento de LG, fuerte en matematicas y codigo.",
+    "provider": "LG AI Research / Ollama",
+    "ollama_tag": "exaone-deep:7.8b",
+    "use_cases": [
+      "analysis",
+      "code"
+    ]
+  },
+  {
+    "id": "minicpm_v_8b",
+    "name": "MiniCPM-V 8B",
+    "category": "Text (LLM)",
+    "params": "8 Billion",
+    "context": "32K ctx",
+    "vram_q4": 6.1,
+    "ram_q4": 9.1,
+    "description": "Modelo de vision eficiente, capaz de leer texto en imagenes.",
+    "provider": "OpenBMB / Ollama",
+    "ollama_tag": "minicpm-v:8b",
+    "use_cases": [
+      "vision"
+    ]
+  },
+  {
+    "id": "llama3.2_vision_11b",
+    "name": "Llama 3.2 Vision 11B",
+    "category": "Text (LLM)",
+    "params": "11 Billion",
+    "context": "128K ctx",
+    "vram_q4": 8.4,
+    "ram_q4": 13.4,
+    "description": "Modelo multimodal de Meta para describir y analizar imagenes.",
+    "provider": "Meta / Ollama",
+    "ollama_tag": "llama3.2-vision:11b",
+    "use_cases": [
+      "vision",
+      "chat"
+    ]
+  },
+  {
+    "id": "embeddinggemma_300m",
+    "name": "EmbeddingGemma 300M",
+    "category": "Text (LLM)",
+    "params": "0.3 Billion",
+    "context": "2K ctx",
+    "vram_q4": 1,
+    "ram_q4": 1.2,
+    "description": "Modelo de embeddings para busqueda semantica y RAG, funciona en cualquier equipo.",
+    "provider": "Google / Ollama",
+    "ollama_tag": "embeddinggemma:300m",
+    "use_cases": [
+      "rag"
+    ]
+  },
+  {
+    "id": "qwen3_embedding_0.6b",
+    "name": "Qwen3 Embedding 0.6B",
+    "category": "Text (LLM)",
+    "params": "0.6 Billion",
+    "context": "32K ctx",
+    "vram_q4": 1,
+    "ram_q4": 1.2,
+    "description": "Embeddings multilingues compactos para RAG.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3-embedding:0.6b",
+    "use_cases": [
+      "rag"
+    ]
+  },
+  {
+    "id": "qwen3_embedding_4b",
+    "name": "Qwen3 Embedding 4B",
+    "category": "Text (LLM)",
+    "params": "4 Billion",
+    "context": "32K ctx",
+    "vram_q4": 3,
+    "ram_q4": 4.5,
+    "description": "Embeddings de alta calidad para busqueda en documentos.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen3-embedding:4b",
+    "use_cases": [
+      "rag"
+    ]
+  },
+  {
+    "id": "qwen4_35b",
+    "name": "Qwen4 35B-A3B",
+    "category": "Text (LLM)",
+    "params": "35 Billion (MoE)",
+    "context": "1M ctx",
+    "vram_q4": 23.7,
+    "ram_q4": 37.9,
+    "description": "El Qwen de pesos abiertos mas reciente de Alibaba (Apache 2.0): MoE con solo 3B activos y contexto de 1M tokens.",
+    "provider": "Alibaba / Ollama",
+    "ollama_tag": "qwen4:35b",
+    "use_cases": [
+      "chat",
+      "code",
+      "analysis"
+    ]
+  }
+]

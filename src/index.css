@@ -1,0 +1,70 @@
+@font-face {
+  font-family: "Overpass";
+  src: url("./assets/fonts/overpass-variable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #131210;
+  --bg-raised: #1b1915;
+  --bg-sunken: #0d0c0a;
+  --line: #332f27;
+  --line-soft: #231f19;
+  --ink: #f3efe6;
+  --ink-dim: #a39a8a;
+  --ink-faint: #6b6253;
+
+  --brass: #c9a24b;
+  --brass-dim: #8a713a;
+  --brass-wash: #332a1a;
+
+  --tier-great: #5fb88b;
+  --tier-well: #8fc9a0;
+  --tier-decent: #d9a441;
+  --tier-tight: #cb7a3e;
+  --tier-heavy: #c4534f;
+
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Consolas, "Liberation Mono", monospace;
+  --sans: "Overpass", "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+select {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--brass-wash);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 100px;
+}
